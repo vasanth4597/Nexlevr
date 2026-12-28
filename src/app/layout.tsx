@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Nexlevr — AI Innovation Studio & Link-in-Bio",
+  title: "Nexlevr — AI Innovation Studio, Link-in-Bio & Prompt Log",
   description:
-    "Nexlevr Tasks archive: Task 1 (AI Innovation & Business Growth Studio) and Task 2 (Mobile-first Nexlevr Link-in-Bio).",
+    "Nexlevr Tasks archive: Task 1 (AI Innovation & Business Growth Studio), Task 2 (Nexlevr Link-in-Bio), and Task 3 (AI Development Prompt Log).",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
